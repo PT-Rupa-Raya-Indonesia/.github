@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="PT Rupa Raya Indonesia: software untuk konstruksi dan desain, Indonesia dan Jepang">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1B2E"/>
+      <stop offset="1" stop-color="#12304F"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3E7CB1" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#E8573C"/>
+      <stop offset="1" stop-color="#F2A541"/>
+    </linearGradient>
+    <style>
+      .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .jp{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+      .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:d 3.2s ease-out forwards}
+      .d2{animation-delay:.5s}.d3{animation-delay:1s}
+      .pulse{animation:p 2.4s ease-in-out infinite}
+      @keyframes d{to{stroke-dashoffset:0}}
+      @keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.pulse{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- text block -->
+  <rect x="64" y="84" width="56" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="148" class="t" font-size="50" font-weight="700" fill="#FFFFFF">Rupa Raya</text>
+  <text x="64" y="186" class="t" font-size="20" font-weight="500" fill="#9FC3E7" letter-spacing="3">PT RUPA RAYA INDONESIA</text>
+  <text x="64" y="236" class="t" font-size="19" fill="#DCE8F5">Software untuk industri konstruksi &amp; desain</text>
+  <text x="64" y="264" class="jp" font-size="16" fill="#9FC3E7">建設・デザインのためのソフトウェア</text>
+
+  <!-- ID ⇄ JP chip -->
+  <g transform="translate(64 290)">
+    <rect width="190" height="32" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".2"/>
+    <text x="95" y="21" class="t" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">INDONESIA ⇄ JAPAN</text>
+  </g>
+
+  <!-- isometric building wireframe -->
+  <g transform="translate(820 40)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ground slab -->
+    <path class="draw" d="M0 210 L150 290 L300 210 L150 130 Z" stroke="#3E7CB1" stroke-width="1.5" fill="#3E7CB1" fill-opacity=".08"/>
+    <!-- tall tower -->
+    <path class="draw d2" d="M60 200 L60 70 L130 35 L200 70 L200 200 M60 70 L130 105 L200 70 M130 105 L130 240 M60 200 L130 240 L200 200" stroke="#9FC3E7" stroke-width="2"/>
+    <path d="M60 70 L130 105 L130 240 L60 200 Z" fill="#9FC3E7" fill-opacity=".10"/>
+    <path d="M130 105 L200 70 L200 200 L130 240 Z" fill="#9FC3E7" fill-opacity=".04"/>
+    <!-- floor lines -->
+    <path class="draw d3" d="M60 102 L130 137 L200 102 M60 134 L130 169 L200 134 M60 166 L130 201 L200 166" stroke="#9FC3E7" stroke-opacity=".5" stroke-width="1"/>
+    <!-- low block -->
+    <path class="draw d2" d="M200 170 L200 130 L250 155 L250 195 M200 130 L235 112 L285 137 L250 155 M285 137 L285 177 L250 195" stroke="url(#accent)" stroke-width="2"/>
+    <!-- dimension line -->
+    <path d="M30 70 L30 200 M24 70 L36 70 M24 200 L36 200" stroke="#F2A541" stroke-opacity=".7" stroke-width="1"/>
+    <circle class="pulse" cx="130" cy="35" r="5" fill="#F2A541"/>
+  </g>
+</svg>
