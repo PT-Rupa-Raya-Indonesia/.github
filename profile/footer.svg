@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Terima kasih sudah berkunjung. ご覧いただきありがとうございます。">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1B2E"/><stop offset="1" stop-color="#12304F"/></linearGradient>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#E8573C"/><stop offset="1" stop-color="#F2A541"/></linearGradient>
+    <style>
+      .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .jp{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+      .w{animation:b 3s ease-in-out infinite}.w2{animation-delay:1s}.w3{animation-delay:2s}
+      @keyframes b{0%,100%{opacity:.25}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.w{animation:none;opacity:.7}}
+    </style>
+  </defs>
+  <rect width="1200" height="150" rx="16" fill="url(#bg)"/>
+  <!-- skyline -->
+  <path d="M0 150 V118 H60 V96 H100 V118 H140 V70 H190 V118 H230 V88 H262 V60 H296 V118 H350 V100 H400 V118 H460 V82 H500 V118 H700 V92 H740 V118 H780 V64 H820 V40 H850 V64 H880 V118 H930 V96 H980 V118 H1030 V78 H1070 V118 H1120 V100 H1160 V118 H1200 V150 Z" fill="#3E7CB1" fill-opacity=".14" stroke="#3E7CB1" stroke-opacity=".45"/>
+  <rect class="w" x="152" y="82" width="8" height="8" fill="#F2A541"/>
+  <rect class="w w2" x="272" y="72" width="8" height="8" fill="#F2A541"/>
+  <rect class="w w3" x="830" y="52" width="8" height="8" fill="#F2A541"/>
+  <rect class="w w2" x="1042" y="90" width="8" height="8" fill="#F2A541"/>
+  <rect x="580" y="30" width="40" height="5" rx="2.5" fill="url(#a)"/>
+  <text x="600" y="68" class="t" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Terima kasih sudah berkunjung</text>
+  <text x="600" y="96" class="jp" font-size="15" fill="#9FC3E7" text-anchor="middle">ご覧いただきありがとうございます</text>
+</svg>
